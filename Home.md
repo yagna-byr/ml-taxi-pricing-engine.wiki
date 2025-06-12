@@ -15,7 +15,7 @@ Two main services are exposed:
 - **Prediction API:** Calculates the base fare using a trained machine learning model.
 - **Pricing Rule API:** Adjusts fare based on time, weather, and demand—mimicking surge pricing systems used in the industry.
 
-![Taxi Fare Prediction Architecture](architectur.png)
+![Taxi Fare Prediction Architecture](https://github.com/yagna-byr/ml-taxi-pricing-engine/blob/main/architectur.png)
 ---
 
 ## 🧱 Key Modules
